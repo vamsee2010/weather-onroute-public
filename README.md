@@ -12,6 +12,7 @@ Cross-platform React Native (Expo) app that provides real-time weather updates a
 - Route entry (origin + destination, optional current location)
 - Weather conditions along the path (sampled and timed to ETA)
 - Road closures and incident alerts displayed on a map and in a list
+- Live traffic updates (Waze community data via third-party API + optional deep link to Waze app)
 
 ## Data Sources (planned)
 
@@ -20,6 +21,7 @@ Cross-platform React Native (Expo) app that provides real-time weather updates a
 | Weather forecasts    | Open-Meteo                      | No API key required            |
 | US weather alerts    | National Weather Service        | api.weather.gov                |
 | Road closures        | CommuteScout / Road511          | Official DOT feeds             |
+| Live traffic         | WazeAPI.com (or similar)        | Community alerts; free tier available |
 | Routing              | OpenRouteService or OSRM        | Free tiers on OSM data         |
 
 ## Getting Started
