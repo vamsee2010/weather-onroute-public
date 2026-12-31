@@ -13,3 +13,8 @@
 - Guest mode
 - Admin dashboard and visit stats (NoSQL / Firestore)
 - Admin account: vamsee2010@gmail.com
+- `.gitignore` for dependencies, build output, and local environment files
+
+### Fixed
+- CI failing at Node setup because no `package-lock.json` was committed
+- Web export failing because `react-dom` and `react-native-web` were missing from `package.json`
